@@ -1,0 +1,1 @@
+1. using omdbApi for the movies.... go to api key option then fill the details 

@@ -1,0 +1,13 @@
+.moviepack{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 50px 0px 50px 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.ifcolor{
+    color: white;
+    font-weight: 800;
+}

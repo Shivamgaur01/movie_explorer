@@ -1,0 +1,14 @@
+.searchinput{
+    height: 30px;
+    padding: 0px 30px;
+    border-radius: 12px;
+}
+
+.formstyle{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-top: 40px;
+    gap: 12px;
+    
+}
